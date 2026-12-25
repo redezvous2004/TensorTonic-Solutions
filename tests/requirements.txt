@@ -1,0 +1,6 @@
+numpy>=2.0
+scipy
+scikit-learn
+torch
+torchvision
+pytest

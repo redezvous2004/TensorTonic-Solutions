@@ -10,6 +10,30 @@ TensorTonic is a platform where you can implement core algorithms of Machine Lea
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
 
+## Find your way
+
+| Topic | Examples |
+|---|---|
+| Architectures, piece by piece | [alexnet](alexnet), [bert](bert), [ddpm](ddpm), [densenet](densenet), [gan](gan), [gru](gru), [kimik3](kimik3), [lstm](lstm), [resnet](resnet), [rnn](rnn), [transformer](transformer), [unet](unet), [vae](vae), [vgg](vgg), [vit](vit), [word2vec](word2vec) |
+| Optimisers and schedules | [adadelta-optimizer](adadelta-optimizer), [adagrad-optimizer](adagrad-optimizer), [adam-optimizer](adam-optimizer), [adamw-optimizer](adamw-optimizer), [nadam-optimizer](nadam-optimizer), [nesterov-momentum](nesterov-momentum), [rmsprop-optimizer](rmsprop-optimizer), [lbfgs-two-loop](lbfgs-two-loop), [cosine-annealing-lr](cosine-annealing-lr), [linear-lr-scheduler](linear-lr-scheduler), [warmup-decay-lr](warmup-decay-lr), [gradient-clipping](gradient-clipping) |
+| Losses | [binary-focal-loss](binary-focal-loss), [contrastive-loss](contrastive-loss), [cosine-embedding-loss](cosine-embedding-loss), [cross-entropy-loss](cross-entropy-loss), [dice-loss](dice-loss), [focal-loss](focal-loss), [hinge-loss](hinge-loss), [huber-loss](huber-loss), [info-nce-loss](info-nce-loss), [kl-divergence](kl-divergence), [label-smoothing-loss](label-smoothing-loss), [triplet-loss](triplet-loss), [wasserstein-critic-loss](wasserstein-critic-loss) |
+| Classical machine learning | [decision-tree-split](decision-tree-split), [gaussian-naive-bayes](gaussian-naive-bayes), [isotonic-calibration](isotonic-calibration), [k-means-assignment](k-means-assignment), [knn-distance](knn-distance), [linear-regression-closed-form](linear-regression-closed-form), [logistic-regression-training](logistic-regression-training), [pca-projection](pca-projection), [random-forest-vote](random-forest-vote), [ridge-regression](ridge-regression) |
+| Evaluation | [auc](auc), [bleu-score](bleu-score), [classification-metrics](classification-metrics), [cohens-kappa](cohens-kappa), [expected-calibration-error](expected-calibration-error), [mean-average-precision](mean-average-precision), [ndcg](ndcg), [roc-curve](roc-curve), [silhouette-score](silhouette-score) |
+| Vision operations | [anchor-box-generation](anchor-box-generation), [bilinear-interpolation](bilinear-interpolation), [conv2d-image-filtering](conv2d-image-filtering), [iou-bounding-box](iou-bounding-box), [non-maximum-suppression](non-maximum-suppression), [roi-pooling](roi-pooling), [sobel-edge-detection](sobel-edge-detection) |
+| Reinforcement learning | [compute-advantage](compute-advantage), [gae-computation](gae-computation), [policy-gradient-loss](policy-gradient-loss), [q-learning-update](q-learning-update), [sarsa-update](sarsa-update), [value-iteration-step](value-iteration-step) |
+| Data and MLOps | [data-drift-detection](data-drift-detection), [etl-dependency-orchestration](etl-dependency-orchestration), [feature-store-lookup](feature-store-lookup), [shadow-deployment-evaluation](shadow-deployment-evaluation), [train-serving-skew](train-serving-skew) |
+
+## Tests
+
+TensorTonic checks each solution on its own cases. [`tests/test_solutions.py`](tests/test_solutions.py) adds an independent check: about 40
+of the solutions run on random inputs and must agree with scikit-learn, SciPy or PyTorch. Where a problem defines something slightly
+differently (for example `sqrt(G + eps)` instead of `sqrt(G) + eps` in AdaGrad), the test says so.
+
+```bash
+pip install -r tests/requirements.txt
+python -m pytest tests
+```
+
 <!-- tensortonic:start -->
 # redezvous2004's TensorTonic Solutions
 
